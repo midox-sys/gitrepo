@@ -1,3 +1,4 @@
 Modification depuis master
 Modification depuis feature-conflict
 
+Nouvelle ligne
